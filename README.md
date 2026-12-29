@@ -1,6 +1,6 @@
 <p align="center"><img src="logo.png" width="160" alt="Logo Kompres Dokumen"></p>
 
-<h1 align="center">Kompres Dokumen</h1>
+<h1 align="center">Kompres PDF, DOCX, JPG, PNG, WEBP, BMP, dan TIFF</h1>
 
 
 ## Catatan
