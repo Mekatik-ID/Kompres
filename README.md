@@ -13,8 +13,9 @@
 - File diproses di komputer sendiri, tidak diunggah ke internet
 
 ## Cara Pakai
-Seret file, pilih ukuran maksimal, lalu klik **Mulai Kompres**.
-Library dipasang otomatis saat pertama dijalankan, jadi perlu internet. Bila tidak tersedia
+1. Unduh `Kompres.exe`, lalu klik dua kali.
+2. Seret file, pilih ukuran maksimal, lalu klik **Mulai Kompres**.
+Hasil tersimpan di `Downloads/Kompres_Dokumen`.
 
 ## Catatan
 
