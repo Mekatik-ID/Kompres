@@ -2,8 +2,6 @@
 
 <h1 align="center">Kompres Dokumen</h1>
 
-<p align="center">Aplikasi Windows untuk mengecilkan PDF, Word, dan foto sampai di bawah ukuran target.</p>
-
 ## Fitur
 - Mendukung PDF, DOCX, JPG, PNG, WEBP, BMP, dan TIFF
 - Target ukuran bisa diatur (500 KB, 1 MB, 2 MB, atau angka sendiri)
