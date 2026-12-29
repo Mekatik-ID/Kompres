@@ -2,18 +2,6 @@
 
 <h1 align="center">Kompres Dokumen</h1>
 
-## Fitur
-- Mendukung PDF, DOCX, JPG, PNG, WEBP, BMP, dan TIFF
-- Target ukuran bisa diatur (500 KB, 1 MB, 2 MB, atau angka sendiri)
-- Bisa memproses banyak file sekaligus dengan cara seret dan lepas
-- Hasil bisa digabung ke satu file ZIP
-- Tampilan modern dengan tema gelap dan terang
-- File diproses di komputer sendiri, tidak diunggah ke internet
-
-## Cara Pakai
-1. Unduh `Kompres.exe`, lalu klik dua kali.
-2. Seret file, pilih ukuran maksimal, lalu klik **Mulai Kompres**.
-Hasil tersimpan di `Downloads/Kompres_Dokumen`.
 
 ## Catatan
 
